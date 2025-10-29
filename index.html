@@ -10,14 +10,15 @@
 
   <link rel="icon" href="favicon.png" type="image/png" />
 
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6FFECR6J8E"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-6FFECR6J8E');
   </script>
+
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -118,7 +119,7 @@
     </p>
   </section>
 
-   <!-- Kontak Section (Versi Sederhana) -->
+  <!-- Kontak Section -->
   <section id="contact" class="contact">
     <h2>Hubungi Kami</h2>
     <p>
@@ -127,7 +128,7 @@
     <ul>
       <li>📱 WhatsApp: <a href="https://wa.me/6289525939647" target="_blank">0895-2593-9647</a></li>
       <li>📧 Email: <a href="mailto:glad2glow@example.com">glad2glow@example.com</a></li>
-      <li>📸 Instagram: <a href="https://www.instagram.com/glad2glow/" target="_blank">@https://www.instagram.com/glad2glow/</a></li>
+      <li>📸 Instagram: <a href="https://www.instagram.com/glad2glow/" target="_blank">@glad2glow</a></li>
     </ul>
   </section>
 
@@ -174,7 +175,7 @@
 
   <!-- Kirim ke WhatsApp -->
   <script>
-    document.getElementById("contactForm").addEventListener("submit", function(e) {
+    document.getElementById("contactForm")?.addEventListener("submit", function(e) {
       e.preventDefault();
       const name = document.getElementById("name").value;
       const email = document.getElementById("email").value;
